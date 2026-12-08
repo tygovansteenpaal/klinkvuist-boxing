@@ -2,7 +2,7 @@
 import { onMounted, ref } from 'vue'
 
 const lines = [
-  { words: ['Northpaw', 'boxing'], link: { href: '#about', label: 'ABOUT' } },
+  { words: ['Klinkvuist', 'boxing'], link: { href: '#about', label: 'ABOUT' } },
   { words: ['club.', 'Train'], link: { href: '#classes', label: 'CLASSES' } },
   { words: ['hard,', 'stay'], link: { href: '#timetable', label: 'TIMETABLE' } },
   { words: ['humble.'], link: { href: '#join', label: 'JOIN' } },

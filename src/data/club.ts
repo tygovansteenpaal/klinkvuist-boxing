@@ -1,4 +1,4 @@
-// Northpaw is a fictional boxing club. Classes, times and prices are invented.
+// Klinkvuist is a fictional boxing club. Classes, times and prices are invented.
 
 export interface BoxingClass {
   id: string
@@ -55,5 +55,5 @@ export const plans = [
   { name: 'Unlimited', price: '€59', note: 'Per month, every class and open gym' },
 ]
 
-export const repo = 'https://github.com/tygovansteenpaal/northpaw-boxing'
+export const repo = 'https://github.com/tygovansteenpaal/klinkvuist-boxing'
 export const image = (file: string) => `${import.meta.env.BASE_URL}images/${file}`

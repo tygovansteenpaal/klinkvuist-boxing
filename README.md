@@ -1,10 +1,10 @@
-# Northpaw Boxing Club
+# Klinkvuist Boxing Club
 
-A concept site for **Northpaw**, a fictional boxing club in an old harbour warehouse. The club, the classes, the timetable and the prices are made up.
+A concept site for **Klinkvuist**, a fictional boxing club in an old harbour warehouse. The club, the classes, the timetable and the prices are made up.
 
-**Live:** https://tygovansteenpaal.github.io/northpaw-boxing/
+**Live:** https://tygovansteenpaal.github.io/klinkvuist-boxing/
 
-![Northpaw Boxing Club](public/images/np-gym.jpg)
+![Klinkvuist Boxing Club](public/images/np-gym.jpg)
 
 ## Stack
 

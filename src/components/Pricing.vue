@@ -12,6 +12,6 @@ import { plans } from '../data/club'
         <p>{{ p.note }}</p>
       </div>
     </div>
-    <p class="note">Northpaw is a fictional club. These plans are part of the concept and cannot be bought.</p>
+    <p class="note">Klinkvuist is a fictional club. These plans are part of the concept and cannot be bought.</p>
   </section>
 </template>

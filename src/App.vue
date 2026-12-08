@@ -18,9 +18,9 @@ const { y } = useScroll()
 </script>
 
 <template>
-  <div class="mono" :style="{ transform: `translate(-50%, calc(-50% + ${y * -0.15}px))` }" aria-hidden="true">Np</div>
+  <div class="mono" :style="{ transform: `translate(-50%, calc(-50% + ${y * -0.15}px))` }" aria-hidden="true">Kv</div>
 
-  <a class="logo-top" href="#top"><img :src="image('np-logo.jpg')" alt="Northpaw Boxing Club logo" /></a>
+  <a class="logo-top" href="#top"><img :src="image('kv-logo.jpg')" alt="Klinkvuist Boxing Club logo" /></a>
   <button class="menu-btn" type="button" :class="{ open: menuOpen }" @click="menuOpen = !menuOpen">
     MENU <span class="plus">+</span>
   </button>
