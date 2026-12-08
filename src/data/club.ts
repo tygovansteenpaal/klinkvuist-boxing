@@ -1,4 +1,3 @@
-// Klinkvuist is a fictional boxing club. Classes, times and prices are invented.
 
 export interface BoxingClass {
   id: string

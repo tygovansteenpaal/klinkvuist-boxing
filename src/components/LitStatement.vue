@@ -15,7 +15,6 @@ const { y } = useScroll()
 const height = ref(1)
 onMounted(() => (height.value = window.innerHeight))
 
-/** How many words are lit, based on how far the section has scrolled through the viewport. */
 const lit = computed(() => {
   if (!el.value) return 0
   void y.value

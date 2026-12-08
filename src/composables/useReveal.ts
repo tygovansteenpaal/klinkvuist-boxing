@@ -1,6 +1,5 @@
 import { onBeforeUnmount, onMounted } from 'vue'
 
-/** Adds the class "in" to every element matching the selector once it scrolls into view. */
 export function useReveal(selector: string, threshold = 0.3) {
   let observer: IntersectionObserver | undefined
 
